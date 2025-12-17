@@ -1,0 +1,17 @@
+@font-face {
+    font-family: Ros;
+    src: url(./src/Niconne-Regular.ttf);
+}
+
+body {
+    background: #d52e3f;
+}
+
+.Ros {
+    color: #faeed8;
+    font-size: 208px;
+    font-family: Ros;
+    text-align: center;
+    text-shadow: 
+    5px 5px 0px #ec472b, 10px 8px 2px #f09f33, 15px 12px 1px #48b59d, 20px 15px 3px #01817c, 25px 19px 4px #022b34, 30px 22px 5px #c61827
+}
